@@ -36,21 +36,6 @@ body{
     color: #323030;
 }
 
-.banner{
-    height : 7vh;
-    display: flex;
-    align-items: center;
 
-}
 
-.banner .bannerlogo{
-    height : 100%;
-    width : auto;
-    display: inline-block;
-}
 
-.banner .bannerText{
-    display: inline-block;
-    padding : 5px;
-    font-family: 'JetBrains Mono', monospace;
-}
